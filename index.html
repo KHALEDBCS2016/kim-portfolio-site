@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي الاحترافي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 1rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #f39c12;
+        }
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 150px 2rem 100px;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        .btn {
+            display: inline-block;
+            background: #f39c12;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #e67e22;
+            transform: translateY(-3px);
+        }
+        .section {
+            padding: 80px 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            color: #3498db;
+            margin-bottom: 1rem;
+        }
+        .about {
+            background: #ecf0f1;
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .about-img {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+            font-size: 8rem;
+        }
+        .contact {
+            background: #2c3e50;
+            color: white;
+        }
+        .contact h2 {
+            color: white;
+        }
+        .contact form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .contact input, .contact textarea {
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+        .contact textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        footer {
+            background: #1a252f;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">&#9889; موقعي</div>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتي</a></li>
+                <li><a href="#about">من أنا</a></li>
+                <li><a href="#contact">تواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>مرحباً بك في موقعي&#128075;</h1>
+        <p>أنا مطور ويب ومصمم مواقع إبداعية. أحول الأفكار إلى واقع رقمي مذهل.</p>
+        <a href="#contact" class="btn">تواصل معي</a>
+    </section>
+
+    <section id="services" class="section">
+        <h2>خدماتي</h2>
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon">&#128187;</div>
+                <h3>تطوير الويب</h3>
+                <p>بناء مواقع ويب حديثة ومتجاوبة بأحدث التقنيات</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">&#127912;</div>
+                <h3>التصميم الإبداعي</h3>
+                <p>تصاميم فريدة تعكس هوية علامتك التجارية</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">&#128241;</div>
+                <h3>تطبيقات الجوال</h3>
+                <p>تطوير تطبيقات جوال عصرية وسهلة الاستخدام</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section about">
+        <div class="about-img">&#128100;</div>
+        <div class="about-text">
+            <h2>من أنا</h2>
+            <p>مطور ويب متحمس بخبرة في بناء الحلول الرقمية. أعمل بشغف لتحويل الأفكار إلى منتجات رقمية استثنائية.</p>
+            <p>أتخصص في تطوير واجهات المستخدم وتطوير الخوادم ودمج الأنظمة المختلفة.</p>
+            <a href="#contact" class="btn">دعنا نتحدث</a>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <h2>تواصل معي</h2>
+        <form>
+            <input type="text" placeholder="الاسم" required>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <textarea placeholder="الرسالة" required></textarea>
+            <button type="submit" class="btn">إرسال</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 جميع الحقوق محفوظة | تم التصميم بواسطة &#128150;</p>
+    </footer>
+</body>
+</html>
